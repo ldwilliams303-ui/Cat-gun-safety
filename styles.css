@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: space-between;
+}
+
+div {
+    margin: 20px;
+}
+
+
+
+.breadcrumb {
+    color: #595959;
+    font-size: 15px;
+}
+
+.main-img {
+    box-shadow: 0px 2px 5px lightgray;
+    width: 400px;
+}
+
+
+
+.title {
+    font-weight: lighter;
+    font-size: 35px;
+}
+
+a {
+    color: #007185;
+} 
+
+.ratings-img {
+    width: 100px;
+}
+
+p {
+    font-weight: 40px;
+    font-size: 18px;
+}
+
+
+.blue-border {
+    border: 1px dotted blue;
+}
